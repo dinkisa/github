@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"my-mcp-server-068af746": {
+			"url": "https://mcppulse.10academy.org/proxy",
+			"type": "http",
+            "headers": {
+
+                "X-Device":"windows",
+                "X-Coding-Tool":"vscode"
+            }
+		}
+	},
+	"inputs": []
+}
